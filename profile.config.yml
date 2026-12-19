@@ -75,10 +75,13 @@ show_verification_statuses:
 #   SIGNED: "GPG SIGNED"
 
 # Optional: define custom badge categories (2-9 uppercase chars; keywords work in any language)
-custom_badges:
-  - name: "CI"
-    color: "amber"
-    keywords: ["workflow", "action", "ci:", "pipeline"]
+# custom_badges:
+#   - name: PERF
+#     color: cyan # emerald | cyan | amber | crimson
+#     keywords: ["perf:", "⚡", "latency", "benchmark"]
+#   - name: INFRA
+#     color: amber
+#     keywords: ["infra:", "docker", "k8s", "terraform"]
 
 # ── Theme Accent Color Overrides (all layouts) ───────────────────────────────
 # Override any of the 4 semantic accent colors with a 6-digit hex code.
