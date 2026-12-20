@@ -96,8 +96,11 @@ preserve_on_error: true
 auto_commit: false
 commit_message: "chore(signoff): update verified engineering profile"
 
-ai_classifier: false
-ai_model: "openai/gpt-4o-mini"
+# AI classifier settings (ai_classifier, ai_base_url, ai_model, ai_api_key)
+# are configured in .github/workflows/signoff.yml.
+# ai_classifier: false
+# ai_base_url: "https://generativelanguage.googleapis.com/v1beta/openai"
+# ai_model: "gemini-3.5-flash-lite"
 
 hardening_keywords: []
 exclude_keywords: ["chore(signoff):"]
